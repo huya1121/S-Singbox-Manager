@@ -48,7 +48,7 @@
 
 ```bash
 
-curl -fsSL https://raw.githubusercontent.com/88860/S-Singbox-Manager/main/s.sh -o /root/s.sh && chmod 700 /root/s.sh && bash /root/s.sh
+curl -fsSL https://raw.githubusercontent.com/huya1121/S-Singbox-Manager/main/s.sh -o /root/s.sh && chmod 700 /root/s.sh && bash /root/s.sh
 
 ```
 
